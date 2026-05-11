@@ -1,0 +1,30 @@
+[project]
+name = "ai-coding-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "graphifyy>=0.7.5",
+    "langchain-core>=1.3.2",
+    "langchain-ollama>=1.1.0",
+    "langgraph>=1.1.10",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+assistant = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.uv]
+package = true
+dev-dependencies = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

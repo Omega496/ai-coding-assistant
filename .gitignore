@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+build/
+dist/
+wheels/
+*.egg-info/
+.env
+
+
+# Virtual environments
+.venv
+
+# Node
+node_modules/
+
+# Generated output
+graphify-out/
+ 
+ test-project/
+
+ .agents/
+ .claude/
+ .opencode/
+ .graphifyignore
+ .python-version
+
+ AGENTS.md
+ CLAUDE.md
+ 
