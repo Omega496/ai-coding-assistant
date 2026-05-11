@@ -20,12 +20,11 @@ graphify-out/
  
  test-project/
 
- .agents/
- .claude/
- .opencode/
- .graphifyignore
- .python-version
+.agents/
+.claude/
+.opencode/
+.graphifyignore
+.python-version
 
- AGENTS.md
- CLAUDE.md
- 
+AGENTS.md
+CLAUDE.md
